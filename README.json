@@ -138,7 +138,7 @@
             "language": "JavaScript",
             "license": "MIT",
             "last_commit": "2022-12-10T17:14:46Z",
-            "open_issues": 121,
+            "open_issues": 122,
             "owner": "gajus",
             "repo": "flow-runtime",
             "stars": 795,
@@ -586,7 +586,7 @@
     }
   ],
   "metadata": {
-    "last_updated": "2026-11-28T08:05:39.279Z",
+    "last_updated": "2026-11-29T07:43:09.259Z",
     "original_repository_info": {
       "archived": false,
       "description": "A list of awesome Flow integrations, tools, tutorials, etc.",
