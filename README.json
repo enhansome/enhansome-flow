@@ -483,8 +483,8 @@
             "id": 105810428,
             "language": "TypeScript",
             "license": "MIT",
-            "last_commit": "2026-11-24T04:47:50Z",
-            "open_issues": 13,
+            "last_commit": "2026-12-01T04:53:13Z",
+            "open_issues": 14,
             "owner": "nvie",
             "repo": "decoders",
             "stars": 446,
@@ -542,7 +542,7 @@
             "id": 127493541,
             "language": "JavaScript",
             "license": "MIT",
-            "last_commit": "2026-10-18T19:11:04Z",
+            "last_commit": "2026-12-01T10:45:40Z",
             "open_issues": 3,
             "owner": "lttb",
             "repo": "flown",
@@ -586,7 +586,7 @@
     }
   ],
   "metadata": {
-    "last_updated": "2026-11-30T08:43:47.538Z",
+    "last_updated": "2026-12-01T16:16:46.263Z",
     "original_repository_info": {
       "archived": false,
       "description": "A list of awesome Flow integrations, tools, tutorials, etc.",
